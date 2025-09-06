@@ -12,7 +12,7 @@ body {
 
 body::before {
     content: '';
-    background: #090909e2;
+    background: #090909d2;
     position: absolute;
     top: 0;
     left: -475px;
